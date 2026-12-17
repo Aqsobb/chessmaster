@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ChessMaster AI</string>
+    <string name="image_preview_description">Pratinjau papan catur</string>
+
+    <string name="btn_camera">Foto Papan Fisik</string>
+    <string name="btn_import">Import Screenshot</string>
+    <string name="btn_suggest_move">Minta Saran Maia</string>
+
+    <string name="side_white">Giliran Putih</string>
+    <string name="side_black">Giliran Hitam</string>
+
+    <string name="elo_label_format">Gaya main Maia: ELO %1$d</string>
+
+    <string name="status_idle">Ambil foto papan fisik atau import screenshot untuk mulai.</string>
+    <string name="status_detecting">Mendeteksi posisi papan…</string>
+    <string name="status_detected_clean">Papan terdeteksi dengan percaya diri tinggi. Siap minta saran.</string>
+    <string name="status_needs_correction">%1$d kotak perlu dikoreksi manual — konfirmasi satu per satu.</string>
+    <string name="status_corrected">Koreksi selesai. Siap minta saran.</string>
+    <string name="status_thinking">Maia (ELO %1$d) sedang mempertimbangkan langkah…</string>
+    <string name="status_suggestion">Maia (ELO %1$d) menyarankan: %2$s</string>
+    <string name="status_error">Terjadi masalah: %1$s</string>
+
+    <string name="correction_dialog_title">Kotak %1$s — pilih isi yang benar</string>
+    <string name="piece_empty">(kosong)</string>
+
+    <string name="btn_live_analysis">Mode Analisis Live</string>
+    <string name="mode_vs_maia">Lawan Maia — ELO %1$d</string>
+    <string name="mode_self_analysis">Analisis Sendiri — ELO %1$d</string>
+    <string name="status_illegal_move">Langkah tidak legal, coba lagi.</string>
+    <string name="status_checkmate">Skakmat — %1$s menang.</string>
+    <string name="status_draw">Remis.</string>
+    <string name="move_quality_format">%1$s — %2$s</string>
+    <string name="live_suggestion_format">Saran Maia selanjutnya: %1$s</string>
+    <string name="eval_format">%1$s</string>
+    <string name="eval_unknown">Eval tidak tersedia</string>
+</resources>
